@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>张三 · 个人作品集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header>
+    <button id="theme-toggle" type="button">🌙 暗色</button>
+    <nav>
+      <a href="#about">关于我</a>
+      <a href="#projects">项目</a>
+      <a href="#skills">技能</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <!-- 首屏：自我介绍 -->
+  <section id="about">
+    <h1>你好，我是张三 👋</h1>
+    <p>一名正在学习编程的初学者，喜欢把想法做成能用的东西。</p>
+    <a href="#projects">看看我的项目</a>
+  </section>
+
+  <!-- 项目列表 -->
+  <section id="projects">
+    <div class="filters">
+  <button type="button" data-filter="all" class="active">全部</button>
+  <button type="button" data-filter="python">Python</button>
+  <button type="button" data-filter="web">网页</button>
+</div>
+    <h2>我的项目</h2>
+
+    <article class="project" data-tags="python">
+      <h3>项目一：个人记账本</h3>
+      <p>用 Python 写的一个命令行记账工具，可以记录每天的花销并生成月度汇总。</p>
+      <p>技术：Python、JSON 文件存储</p>
+    </article>
+
+    <article class="project" data-tags="web">
+      <h3>项目二：天气查询页</h3>
+      <p>输入城市名，调用公开天气接口，显示当前温度和天气状况。</p>
+      <p>技术：HTML、CSS、JavaScript、Fetch API</p>
+    </article>
+
+    <article class="project" data-tags="web">
+      <h3>项目三：待办清单</h3>
+      <p>可以添加、勾选和删除任务，数据保存在浏览器本地。</p>
+      <p>技术：HTML、CSS、JavaScript、localStorage</p>
+    </article>
+  </section>
+
+  <!-- 技能 -->
+  <section id="skills">
+    <h2>我会的技能</h2>
+    <ul>
+      <li>HTML：能写页面结构和内容</li>
+      <li>CSS：能给页面排版和配色</li>
+      <li>JavaScript：懂基础语法和事件处理</li>
+      <li>Python：会写简单脚本和数据处理</li>
+    </ul>
+  </section>
+
+  <!-- 联系方式 -->
+  <section id="contact">
+    <h2>联系我</h2>
+    <p>邮箱：<a href="mailto:your@email.com">your@email.com</a></p>
+    <p>GitHub：<a href="https://github.com/yourname" target="_blank">github.com/yourname</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 张三 · 用 HTML 手写</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
